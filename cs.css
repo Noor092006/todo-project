@@ -81,3 +81,76 @@ font-weight:bold;
     align-items: center;
     gap: 10px;
 }
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        margin-left: 0;
+        margin-right: 0;
+        font-size: 28px;
+        padding: 8px;
+    }
+
+    label {
+        margin-left: 0;
+        display: block;
+        text-align: center;
+        font-size: 18px;
+    }
+
+    input {
+        box-sizing: border-box;
+        font-size: 16px;
+    }
+
+    #text {
+        width: 100%;
+        padding: 10px;
+    }
+
+    #btn {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 10px;
+        padding: 10px;
+    }
+
+    #count,
+    #new {
+        margin-left: 0;
+        text-align: center;
+        display: block;
+        font-size: 18px;
+    }
+
+    .item {
+        margin-left: 0;
+        margin-right: 0;
+        padding: 10px;
+    }
+
+    .task {
+        padding-right: 0;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .left {
+        max-width: 75%;
+        gap: 8px;
+    }
+
+    .left p {
+        margin: 0;
+        word-break: break-word;
+    }
+
+    .task button {
+        margin-left: 5px;
+        font-size: 14px;
+        padding: 7px 10px;
+    }
+}
